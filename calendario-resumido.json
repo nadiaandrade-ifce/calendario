@@ -1,6 +1,6 @@
 {
-  "inst": "IFCE — Campus Canindé",
-  "titulo": "Calendário Letivo 2027 RESUMIDO",
+  "inst": "IFCE - campus Canindé",
+  "titulo": "Calendário Letivo - RESUMIDO",
   "ano": "2027",
   "periodos": [
     {
@@ -314,7 +314,7 @@
       "tipo": "sabletivo",
       "ini": "2027-12-11",
       "fim": "",
-      "desc": "Sábado letivo (repõe segunda)",
+      "desc": "Sábado letivo (repõe segunda))",
       "substitui": "1",
       "destaque": false
     },
@@ -385,7 +385,7 @@
       "tipo": "letivo",
       "ini": "2027-04-09",
       "fim": "",
-      "desc": "Conselho de Classe Prognóstico (CEB)",
+      "desc": "Conselho de Classe Prognóstico",
       "substitui": "",
       "destaque": false,
       "modeloId": "ceb-cc-prog1",
@@ -395,7 +395,7 @@
       "tipo": "letivo",
       "ini": "2027-10-18",
       "fim": "",
-      "desc": "Conselho de Classe Prognóstico (CEB)",
+      "desc": "Conselho de Classe Prognóstico",
       "substitui": "",
       "destaque": false,
       "modeloId": "ceb-cc-prog2",
@@ -425,8 +425,7 @@
       "substitui": "",
       "destaque": true,
       "modeloId": "di-col1",
-      "anoModelo": 2027,
-      "resumo": true
+      "anoModelo": 2027
     },
     {
       "tipo": "evento",
@@ -436,8 +435,7 @@
       "substitui": "",
       "destaque": true,
       "modeloId": "di-col2",
-      "anoModelo": 2027,
-      "resumo": true
+      "anoModelo": 2027
     },
     {
       "tipo": "evento",
@@ -447,8 +445,7 @@
       "substitui": "",
       "destaque": false,
       "modeloId": "cae-acolhida",
-      "anoModelo": 2027,
-      "resumo": true
+      "anoModelo": 2027
     },
     {
       "tipo": "rotina",
@@ -634,7 +631,7 @@
       "tipo": "reuniaopais",
       "ini": "2027-02-17",
       "fim": "",
-      "desc": "Reunião inicial com pais e responsáveis – 1º ano (CEB)",
+      "desc": "Reunião inicial com pais e responsáveis – 1º ano",
       "substitui": "",
       "destaque": false,
       "modeloId": "ceb-pais-ini",
@@ -644,7 +641,7 @@
       "tipo": "reuniaopais",
       "ini": "2027-04-14",
       "fim": "",
-      "desc": "Reunião com pais e responsáveis – resultados da N1 (CEB)",
+      "desc": "Reunião com pais e responsáveis – resultados da N1",
       "substitui": "",
       "destaque": false,
       "modeloId": "ceb-pais-n1",
@@ -654,7 +651,7 @@
       "tipo": "reuniaopais",
       "ini": "2027-10-21",
       "fim": "",
-      "desc": "Reunião com pais e responsáveis – resultados da N3 (CEB)",
+      "desc": "Reunião com pais e responsáveis – resultados da N3",
       "substitui": "",
       "destaque": false,
       "modeloId": "ceb-pais-n3",
@@ -664,7 +661,7 @@
       "tipo": "sabletivo",
       "ini": "2027-02-06",
       "fim": "",
-      "desc": "Sábado letivo extra (repõe segunda)",
+      "desc": "EXTRA",
       "substitui": "1",
       "destaque": false
     },
@@ -672,7 +669,7 @@
       "tipo": "sabletivo",
       "ini": "2027-04-24",
       "fim": "",
-      "desc": "Sábado letivo extra (repõe terça)",
+      "desc": "EXTRA",
       "substitui": "2",
       "destaque": false
     },
@@ -680,7 +677,7 @@
       "tipo": "sabletivo",
       "ini": "2027-08-07",
       "fim": "",
-      "desc": "Sábado letivo extra (repõe quarta)",
+      "desc": "EXTRA",
       "substitui": "3",
       "destaque": false
     },
@@ -688,7 +685,7 @@
       "tipo": "sabletivo",
       "ini": "2027-10-23",
       "fim": "",
-      "desc": "Sábado letivo extra (repõe sexta)",
+      "desc": "EXTRA",
       "substitui": "5",
       "destaque": false
     }
@@ -792,8 +789,7 @@
       "dow": 3,
       "mes": 3,
       "dur": 1,
-      "destaque": true,
-      "resumo": true
+      "destaque": true
     },
     {
       "id": "di-col2",
@@ -805,8 +801,7 @@
       "dow": 3,
       "mes": 9,
       "dur": 1,
-      "destaque": true,
-      "resumo": true
+      "destaque": true
     },
     {
       "id": "di-af1",
@@ -856,7 +851,7 @@
       "id": "ceb-pais-ini",
       "grupo": "CEB",
       "tipo": "reuniaopais",
-      "desc": "Reunião inicial com pais e responsáveis – 1º ano (CEB)",
+      "desc": "Reunião inicial com pais e responsáveis – 1º ano",
       "regra": "semestre",
       "ancora": "s1ini",
       "offset": 14,
@@ -867,7 +862,7 @@
       "id": "ceb-cc-prog1",
       "grupo": "CEB",
       "tipo": "letivo",
-      "desc": "Conselho de Classe Prognóstico (CEB)",
+      "desc": "Conselho de Classe Prognóstico",
       "regra": "semestre",
       "ancora": "s1e1fim",
       "offset": 3,
@@ -878,7 +873,7 @@
       "id": "ceb-pais-n1",
       "grupo": "CEB",
       "tipo": "reuniaopais",
-      "desc": "Reunião com pais e responsáveis – resultados da N1 (CEB)",
+      "desc": "Reunião com pais e responsáveis – resultados da N1",
       "regra": "semestre",
       "ancora": "s1e1fim",
       "offset": 6,
@@ -889,7 +884,7 @@
       "id": "ceb-cc-prog2",
       "grupo": "CEB",
       "tipo": "letivo",
-      "desc": "Conselho de Classe Prognóstico (CEB)",
+      "desc": "Conselho de Classe Prognóstico",
       "regra": "semestre",
       "ancora": "s2e1fim",
       "offset": 3,
@@ -900,7 +895,7 @@
       "id": "ceb-pais-n3",
       "grupo": "CEB",
       "tipo": "reuniaopais",
-      "desc": "Reunião com pais e responsáveis – resultados da N3 (CEB)",
+      "desc": "Reunião com pais e responsáveis – resultados da N3",
       "regra": "semestre",
       "ancora": "s2e1fim",
       "offset": 6,
@@ -1114,8 +1109,7 @@
       "ancora": "s1ini",
       "offset": 0,
       "contagem": "corridos",
-      "dur": 1,
-      "resumo": true
+      "dur": 1
     },
     {
       "id": "cae-carnaval",
