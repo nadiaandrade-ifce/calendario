@@ -1,0 +1,1509 @@
+{
+  "inst": "IFCE — Campus Canindé",
+  "titulo": "Calendário Letivo 2027 RESUMIDO",
+  "ano": "2027",
+  "periodos": [
+    {
+      "nome": "2027.1/ Etapa 1",
+      "ini": "2027-01-25",
+      "fim": "2027-04-06",
+      "meta": 10
+    },
+    {
+      "nome": "2027.1/ Etapa 2",
+      "ini": "2027-04-07",
+      "fim": "2027-06-16",
+      "meta": 10
+    },
+    {
+      "nome": "2027.2/ Etapa 1",
+      "ini": "2027-07-22",
+      "fim": "2027-10-09",
+      "meta": 10
+    },
+    {
+      "nome": "2027.2/ Etapa 2",
+      "ini": "2027-10-13",
+      "fim": "2027-12-27",
+      "meta": 10
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "feriado",
+      "ini": "2027-01-01",
+      "fim": "",
+      "desc": "Confraternização Universal"
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2027-02-08",
+      "fim": "",
+      "desc": "Recesso de Carnaval"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-02-09",
+      "fim": "",
+      "desc": "Carnaval"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-03-26",
+      "fim": "",
+      "desc": "Paixão de Cristo (Sexta-feira Santa)"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-04-21",
+      "fim": "",
+      "desc": "Tiradentes"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-05-01",
+      "fim": "",
+      "desc": "Dia do Trabalho"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-05-27",
+      "fim": "",
+      "desc": "Corpus Christi"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-09-07",
+      "fim": "",
+      "desc": "Independência do Brasil"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-10-12",
+      "fim": "",
+      "desc": "Nossa Senhora Aparecida"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-11-02",
+      "fim": "",
+      "desc": "Finados"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-11-15",
+      "fim": "",
+      "desc": "Proclamação da República"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-11-20",
+      "fim": "",
+      "desc": "Consciência Negra"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-12-25",
+      "fim": "",
+      "desc": "Natal"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-03-25",
+      "fim": "",
+      "desc": "Data Magna",
+      "modeloId": "fl-magna",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2027-02-10",
+      "fim": "2027-02-10",
+      "desc": "Recesso Carnaval",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-03-19",
+      "fim": "",
+      "desc": "São José",
+      "modeloId": "fl-sjose",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2027-05-28",
+      "fim": "",
+      "desc": "Recesso Corpus Christi"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-07-29",
+      "fim": "",
+      "desc": "Feriado Municipal",
+      "modeloId": "fl-municipal",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-10-28",
+      "fim": "",
+      "desc": "Dia do Servidor Público",
+      "modeloId": "fl-servidor",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2027-11-01",
+      "fim": "",
+      "desc": "Recesso escolar"
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2027-10-04",
+      "fim": "",
+      "desc": "São Francisco",
+      "modeloId": "fl-sfrancisco",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2027-09-27",
+      "fim": "2027-10-03",
+      "desc": "Festejos São Francisco",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2027-09-06",
+      "fim": "",
+      "desc": "Recesso escolar",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-02-20",
+      "fim": "",
+      "desc": "Sábado letivo (repõe quarta)",
+      "substitui": "3"
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-03-13",
+      "fim": "",
+      "desc": "Sábado letivo (repõe quinta)",
+      "substitui": "4"
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-04-03",
+      "fim": "",
+      "desc": "Sábado letivo (repõe sexta)",
+      "substitui": "5"
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-05-15",
+      "fim": "",
+      "desc": "Sábado letivo (repõe quinta)",
+      "substitui": "4"
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-06-05",
+      "fim": "",
+      "desc": "Sábado letivo (repõe sexta)",
+      "substitui": "5"
+    },
+    {
+      "tipo": "avaliacao",
+      "ini": "2027-06-17",
+      "fim": "",
+      "desc": "Avaliação Final",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "di-af1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "planejamento",
+      "ini": "2027-06-18",
+      "fim": "",
+      "desc": "Conselho de Classe Deliberativo",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "di-cc1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "ferias",
+      "ini": "2027-06-21",
+      "fim": "2027-07-19",
+      "desc": "Férias docentes",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-08-21",
+      "fim": "",
+      "desc": "Sábado letivo (repõe terça)",
+      "substitui": "2"
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2027-12-24",
+      "fim": "",
+      "desc": "Recesso escolar"
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2027-12-31",
+      "fim": "",
+      "desc": "Recesso escolar"
+    },
+    {
+      "tipo": "avaliacao",
+      "ini": "2027-12-28",
+      "fim": "",
+      "desc": "Avaliação Final",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "di-af2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "planejamento",
+      "ini": "2027-12-29",
+      "fim": "",
+      "desc": "Conselho de Classe Deliberativo",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "di-cc2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "planejamento",
+      "ini": "2027-07-20",
+      "fim": "2027-07-21",
+      "desc": "Encontro Pedagógico",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "di-enc2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-09-18",
+      "fim": "",
+      "desc": "Sábado letivo (repõe segunda)",
+      "substitui": "1",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-11-06",
+      "fim": "",
+      "desc": "Sábado letivo (repõe terça)",
+      "substitui": "2"
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-12-11",
+      "fim": "",
+      "desc": "Sábado letivo (repõe segunda)",
+      "substitui": "1",
+      "destaque": false
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2027-10-11",
+      "fim": "",
+      "desc": "Antecipação Dia do Professor",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "ferias",
+      "ini": "2027-01-04",
+      "fim": "2027-01-19",
+      "desc": "Férias Docentes",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2027-10-29",
+      "fim": "",
+      "desc": "Recesso escolar"
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-10-09",
+      "fim": "",
+      "desc": "Sábado letivo (repõe segunda)",
+      "substitui": "1",
+      "destaque": false
+    },
+    {
+      "tipo": "planejamento",
+      "ini": "2027-01-20",
+      "fim": "2027-01-22",
+      "desc": "Encontro Pedagógico e Planejamento",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "di-enc1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-01-30",
+      "fim": "",
+      "desc": "Sábado letivo (repõe sexta)",
+      "substitui": "5"
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2027-07-30",
+      "fim": "",
+      "desc": "Recesso escolar",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "planejamento",
+      "ini": "2027-12-30",
+      "fim": "",
+      "desc": "Ajustes acadêmico",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "letivo",
+      "ini": "2027-04-09",
+      "fim": "",
+      "desc": "Conselho de Classe Prognóstico (CEB)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "ceb-cc-prog1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "letivo",
+      "ini": "2027-10-18",
+      "fim": "",
+      "desc": "Conselho de Classe Prognóstico (CEB)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "ceb-cc-prog2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-06-21",
+      "fim": "2027-06-25",
+      "desc": "Entrega Boletins",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "letivo",
+      "ini": "2027-12-30",
+      "fim": "",
+      "desc": "Entrega Boletins",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2027-03-03",
+      "fim": "",
+      "desc": "Colação de grau",
+      "substitui": "",
+      "destaque": true,
+      "modeloId": "di-col1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "evento",
+      "ini": "2027-09-01",
+      "fim": "",
+      "desc": "Colação de grau",
+      "substitui": "",
+      "destaque": true,
+      "modeloId": "di-col2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "evento",
+      "ini": "2027-01-25",
+      "fim": "",
+      "desc": "Acolhida dos estudantes",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cae-acolhida",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-05-03",
+      "fim": "2027-05-25",
+      "desc": "Solicitação de reingresso ou reabertura de matrícula para 2027.2 (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-reing2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-05-03",
+      "fim": "2027-05-25",
+      "desc": "Renovação de matrícula para 2027.2 via sistema acadêmico – Técnico em Eventos Semestral (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-renov2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-11-08",
+      "fim": "2027-11-30",
+      "desc": "Solicitação de reingresso ou reabertura de matrícula para 2028.1 (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-reing1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-11-08",
+      "fim": "2027-11-30",
+      "desc": "Renovação de matrícula para 2028.1 via sistema acadêmico – Cursos Técnicos Integrados (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-renov1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-01-18",
+      "fim": "2027-01-21",
+      "desc": "Solicitação de matrícula on-line via sistema acadêmico para 2027.1 (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-mat1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-01-22",
+      "fim": "",
+      "desc": "Processamento das solicitações de matrícula pela CCA (2027.1)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-proc1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-01-25",
+      "fim": "2027-01-27",
+      "desc": "Solicitação de ajuste de matrícula on-line via sistema acadêmico para 2027.1 (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-aj1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-01-25",
+      "fim": "2027-02-03",
+      "desc": "Solicitação de aproveitamento de componente curricular – ingressantes 2027.1 (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-aping1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-01-25",
+      "fim": "2027-02-23",
+      "desc": "Solicitação de trancamento de componente curricular 2027.1 (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-tranc1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-01-25",
+      "fim": "2027-02-23",
+      "desc": "Solicitação de aproveitamento de componente curricular – veteranos 2027.1 (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-apvet1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-01-28",
+      "fim": "",
+      "desc": "Processamento das solicitações de ajuste de matrícula pela CCA (2027.1)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-procaj1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-07-17",
+      "fim": "2027-07-20",
+      "desc": "Solicitação de matrícula on-line via sistema acadêmico para 2027.2 (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-mat2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-07-21",
+      "fim": "",
+      "desc": "Processamento das solicitações de matrícula pela CCA (2027.2)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-proc2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-07-22",
+      "fim": "2027-07-24",
+      "desc": "Solicitação de ajuste de matrícula on-line via sistema acadêmico para 2027.2 (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-aj2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-07-22",
+      "fim": "2027-07-31",
+      "desc": "Solicitação de aproveitamento de componente curricular – ingressantes 2027.2 (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-aping2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-07-22",
+      "fim": "2027-08-20",
+      "desc": "Solicitação de trancamento de componente curricular 2027.2 (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-tranc2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-07-22",
+      "fim": "2027-08-20",
+      "desc": "Solicitação de aproveitamento de componente curricular – veteranos 2027.2 (CCA)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-apvet2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2027-07-26",
+      "fim": "",
+      "desc": "Processamento das solicitações de ajuste de matrícula pela CCA (2027.2)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "cca-procaj2",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "reuniaopais",
+      "ini": "2027-02-17",
+      "fim": "",
+      "desc": "Reunião inicial com pais e responsáveis – 1º ano (CEB)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "ceb-pais-ini",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "reuniaopais",
+      "ini": "2027-04-14",
+      "fim": "",
+      "desc": "Reunião com pais e responsáveis – resultados da N1 (CEB)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "ceb-pais-n1",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "reuniaopais",
+      "ini": "2027-10-21",
+      "fim": "",
+      "desc": "Reunião com pais e responsáveis – resultados da N3 (CEB)",
+      "substitui": "",
+      "destaque": false,
+      "modeloId": "ceb-pais-n3",
+      "anoModelo": 2027
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-02-06",
+      "fim": "",
+      "desc": "Sábado letivo extra (repõe segunda)",
+      "substitui": "1",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-04-24",
+      "fim": "",
+      "desc": "Sábado letivo extra (repõe terça)",
+      "substitui": "2",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-08-07",
+      "fim": "",
+      "desc": "Sábado letivo extra (repõe quarta)",
+      "substitui": "3",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2027-10-23",
+      "fim": "",
+      "desc": "Sábado letivo extra (repõe sexta)",
+      "substitui": "5",
+      "destaque": false
+    }
+  ],
+  "modelo": [
+    {
+      "id": "fl-sjose",
+      "grupo": "Feriados locais",
+      "tipo": "feriado",
+      "desc": "São José",
+      "regra": "fixa",
+      "dia": 19,
+      "mes": 3,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "fl-magna",
+      "grupo": "Feriados locais",
+      "tipo": "feriado",
+      "desc": "Data Magna",
+      "regra": "fixa",
+      "dia": 25,
+      "mes": 3,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "fl-municipal",
+      "grupo": "Feriados locais",
+      "tipo": "feriado",
+      "desc": "Feriado Municipal",
+      "regra": "fixa",
+      "dia": 29,
+      "mes": 7,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "fl-sfrancisco",
+      "grupo": "Feriados locais",
+      "tipo": "feriado",
+      "desc": "São Francisco",
+      "regra": "fixa",
+      "dia": 4,
+      "mes": 10,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "fl-professor",
+      "grupo": "Feriados locais",
+      "tipo": "feriado",
+      "desc": "Dia do professor",
+      "regra": "fixa",
+      "dia": 15,
+      "mes": 10,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "fl-servidor",
+      "grupo": "Feriados locais",
+      "tipo": "feriado",
+      "desc": "Dia do Servidor Público",
+      "regra": "fixa",
+      "dia": 28,
+      "mes": 10,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "di-enc1",
+      "grupo": "DIREN",
+      "tipo": "planejamento",
+      "desc": "Encontro Pedagógico e Planejamento",
+      "regra": "semestre",
+      "ancora": "s1ini",
+      "offset": -3,
+      "contagem": "uteis",
+      "dur": 3
+    },
+    {
+      "id": "di-enc2",
+      "grupo": "DIREN",
+      "tipo": "planejamento",
+      "desc": "Encontro Pedagógico",
+      "regra": "semestre",
+      "ancora": "s2ini",
+      "offset": -2,
+      "contagem": "uteis",
+      "dur": 2
+    },
+    {
+      "id": "di-col1",
+      "grupo": "DIREN",
+      "tipo": "evento",
+      "desc": "Colação de grau",
+      "regra": "semana",
+      "ordem": 1,
+      "dow": 3,
+      "mes": 3,
+      "dur": 1,
+      "destaque": true
+    },
+    {
+      "id": "di-col2",
+      "grupo": "DIREN",
+      "tipo": "evento",
+      "desc": "Colação de grau",
+      "regra": "semana",
+      "ordem": 1,
+      "dow": 3,
+      "mes": 9,
+      "dur": 1,
+      "destaque": true
+    },
+    {
+      "id": "di-af1",
+      "grupo": "DIREN",
+      "tipo": "avaliacao",
+      "desc": "Avaliação Final",
+      "regra": "semestre",
+      "ancora": "s1fim",
+      "offset": 1,
+      "contagem": "uteis",
+      "dur": 1
+    },
+    {
+      "id": "di-cc1",
+      "grupo": "DIREN",
+      "tipo": "planejamento",
+      "desc": "Conselho de Classe Deliberativo",
+      "regra": "semestre",
+      "ancora": "s1fim",
+      "offset": 2,
+      "contagem": "uteis",
+      "dur": 1
+    },
+    {
+      "id": "di-af2",
+      "grupo": "DIREN",
+      "tipo": "avaliacao",
+      "desc": "Avaliação Final",
+      "regra": "semestre",
+      "ancora": "s2fim",
+      "offset": 1,
+      "contagem": "uteis",
+      "dur": 1
+    },
+    {
+      "id": "di-cc2",
+      "grupo": "DIREN",
+      "tipo": "planejamento",
+      "desc": "Conselho de Classe Deliberativo",
+      "regra": "semestre",
+      "ancora": "s2fim",
+      "offset": 2,
+      "contagem": "uteis",
+      "dur": 1
+    },
+    {
+      "id": "ceb-pais-ini",
+      "grupo": "CEB",
+      "tipo": "reuniaopais",
+      "desc": "Reunião inicial com pais e responsáveis – 1º ano (CEB)",
+      "regra": "semestre",
+      "ancora": "s1ini",
+      "offset": 14,
+      "contagem": "uteis",
+      "dur": 1
+    },
+    {
+      "id": "ceb-cc-prog1",
+      "grupo": "CEB",
+      "tipo": "letivo",
+      "desc": "Conselho de Classe Prognóstico (CEB)",
+      "regra": "semestre",
+      "ancora": "s1e1fim",
+      "offset": 3,
+      "contagem": "uteis",
+      "dur": 1
+    },
+    {
+      "id": "ceb-pais-n1",
+      "grupo": "CEB",
+      "tipo": "reuniaopais",
+      "desc": "Reunião com pais e responsáveis – resultados da N1 (CEB)",
+      "regra": "semestre",
+      "ancora": "s1e1fim",
+      "offset": 6,
+      "contagem": "uteis",
+      "dur": 1
+    },
+    {
+      "id": "ceb-cc-prog2",
+      "grupo": "CEB",
+      "tipo": "letivo",
+      "desc": "Conselho de Classe Prognóstico (CEB)",
+      "regra": "semestre",
+      "ancora": "s2e1fim",
+      "offset": 3,
+      "contagem": "uteis",
+      "dur": 1
+    },
+    {
+      "id": "ceb-pais-n3",
+      "grupo": "CEB",
+      "tipo": "reuniaopais",
+      "desc": "Reunião com pais e responsáveis – resultados da N3 (CEB)",
+      "regra": "semestre",
+      "ancora": "s2e1fim",
+      "offset": 6,
+      "contagem": "uteis",
+      "dur": 1
+    },
+    {
+      "id": "cca-mat1",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Solicitação de matrícula on-line via sistema acadêmico para {ano}.1 (CCA)",
+      "regra": "semestre",
+      "ancora": "s1ini",
+      "offset": -7,
+      "contagem": "corridos",
+      "dur": 4
+    },
+    {
+      "id": "cca-proc1",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Processamento das solicitações de matrícula pela CCA ({ano}.1)",
+      "regra": "semestre",
+      "ancora": "s1ini",
+      "offset": -3,
+      "contagem": "corridos",
+      "dur": 1
+    },
+    {
+      "id": "cca-aj1",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Solicitação de ajuste de matrícula on-line via sistema acadêmico para {ano}.1 (CCA)",
+      "regra": "semestre",
+      "ancora": "s1ini",
+      "offset": 0,
+      "contagem": "corridos",
+      "dur": 3
+    },
+    {
+      "id": "cca-aping1",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Solicitação de aproveitamento de componente curricular – ingressantes {ano}.1 (CCA)",
+      "regra": "semestre",
+      "ancora": "s1ini",
+      "offset": 0,
+      "contagem": "corridos",
+      "dur": 10
+    },
+    {
+      "id": "cca-tranc1",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Solicitação de trancamento de componente curricular {ano}.1 (CCA)",
+      "regra": "semestre",
+      "ancora": "s1ini",
+      "offset": 0,
+      "contagem": "corridos",
+      "dur": 30
+    },
+    {
+      "id": "cca-apvet1",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Solicitação de aproveitamento de componente curricular – veteranos {ano}.1 (CCA)",
+      "regra": "semestre",
+      "ancora": "s1ini",
+      "offset": 0,
+      "contagem": "corridos",
+      "dur": 30
+    },
+    {
+      "id": "cca-procaj1",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Processamento das solicitações de ajuste de matrícula pela CCA ({ano}.1)",
+      "regra": "semestre",
+      "ancora": "s1ini",
+      "offset": 3,
+      "contagem": "corridos",
+      "dur": 1
+    },
+    {
+      "id": "cca-reing2",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Solicitação de reingresso ou reabertura de matrícula para {ano}.2 (CCA)",
+      "regra": "fixa",
+      "dia": 3,
+      "mes": 5,
+      "dur": 23,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "cca-renov2",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Renovação de matrícula para {ano}.2 via sistema acadêmico – Técnico em Eventos Semestral (CCA)",
+      "regra": "fixa",
+      "dia": 3,
+      "mes": 5,
+      "dur": 23,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "cca-mat2",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Solicitação de matrícula on-line via sistema acadêmico para {ano}.2 (CCA)",
+      "regra": "semestre",
+      "ancora": "s2ini",
+      "offset": -5,
+      "contagem": "corridos",
+      "dur": 4
+    },
+    {
+      "id": "cca-proc2",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Processamento das solicitações de matrícula pela CCA ({ano}.2)",
+      "regra": "semestre",
+      "ancora": "s2ini",
+      "offset": -1,
+      "contagem": "corridos",
+      "dur": 1
+    },
+    {
+      "id": "cca-aj2",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Solicitação de ajuste de matrícula on-line via sistema acadêmico para {ano}.2 (CCA)",
+      "regra": "semestre",
+      "ancora": "s2ini",
+      "offset": 0,
+      "contagem": "corridos",
+      "dur": 3
+    },
+    {
+      "id": "cca-aping2",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Solicitação de aproveitamento de componente curricular – ingressantes {ano}.2 (CCA)",
+      "regra": "semestre",
+      "ancora": "s2ini",
+      "offset": 0,
+      "contagem": "corridos",
+      "dur": 10
+    },
+    {
+      "id": "cca-tranc2",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Solicitação de trancamento de componente curricular {ano}.2 (CCA)",
+      "regra": "semestre",
+      "ancora": "s2ini",
+      "offset": 0,
+      "contagem": "corridos",
+      "dur": 30
+    },
+    {
+      "id": "cca-apvet2",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Solicitação de aproveitamento de componente curricular – veteranos {ano}.2 (CCA)",
+      "regra": "semestre",
+      "ancora": "s2ini",
+      "offset": 0,
+      "contagem": "corridos",
+      "dur": 30
+    },
+    {
+      "id": "cca-procaj2",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Processamento das solicitações de ajuste de matrícula pela CCA ({ano}.2)",
+      "regra": "semestre",
+      "ancora": "s2ini",
+      "offset": 4,
+      "contagem": "corridos",
+      "dur": 1
+    },
+    {
+      "id": "cca-reing1",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Solicitação de reingresso ou reabertura de matrícula para {ano+1}.1 (CCA)",
+      "regra": "fixa",
+      "dia": 8,
+      "mes": 11,
+      "dur": 23,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "cca-renov1",
+      "grupo": "CCA",
+      "tipo": "rotina",
+      "desc": "Renovação de matrícula para {ano+1}.1 via sistema acadêmico – Cursos Técnicos Integrados (CCA)",
+      "regra": "fixa",
+      "dia": 8,
+      "mes": 11,
+      "dur": 23,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "cae-acolhida",
+      "grupo": "CAE",
+      "tipo": "evento",
+      "desc": "Acolhida dos estudantes",
+      "regra": "semestre",
+      "ancora": "s1ini",
+      "offset": 0,
+      "contagem": "corridos",
+      "dur": 1
+    },
+    {
+      "id": "cae-carnaval",
+      "grupo": "CAE",
+      "tipo": "evento",
+      "desc": "Carnaval Seguro",
+      "regra": "pascoa",
+      "offset": -53,
+      "dur": 2
+    },
+    {
+      "id": "cae-orcamento",
+      "grupo": "CAE",
+      "tipo": "evento",
+      "desc": "Orçamento Participativo",
+      "regra": "semana",
+      "ordem": 1,
+      "dow": 3,
+      "mes": 3,
+      "dur": 1
+    },
+    {
+      "id": "cae-saude",
+      "grupo": "CAE",
+      "tipo": "evento",
+      "desc": "Semana da Saúde",
+      "regra": "semana",
+      "ordem": 1,
+      "dow": 1,
+      "mes": 4,
+      "dur": 4
+    },
+    {
+      "id": "cae-vacina",
+      "grupo": "CAE",
+      "tipo": "evento",
+      "desc": "Campanha de vacinação",
+      "regra": "semana",
+      "ordem": -1,
+      "dow": 1,
+      "mes": 5,
+      "dur": 1
+    },
+    {
+      "id": "cae-junina",
+      "grupo": "CAE",
+      "tipo": "evento",
+      "desc": "Festa Junina",
+      "regra": "semana",
+      "ordem": 1,
+      "dow": 4,
+      "mes": 6,
+      "dur": 1
+    },
+    {
+      "id": "nu-trans",
+      "grupo": "NUGEDS",
+      "tipo": "evento",
+      "desc": "Dia da Visibilidade Trans – Intervenção (NUGEDS)",
+      "regra": "fixa",
+      "dia": 27,
+      "mes": 1,
+      "dur": 1,
+      "ajuste": "util"
+    },
+    {
+      "id": "nu-voto",
+      "grupo": "NUGEDS",
+      "tipo": "evento",
+      "desc": "Dia da Conquista do Voto Feminino no Brasil – Comunicação Institucional (NUGEDS)",
+      "regra": "fixa",
+      "dia": 24,
+      "mes": 2,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "nu-mulheres",
+      "grupo": "NUGEDS",
+      "tipo": "evento",
+      "desc": "Dia Internacional das Mulheres – Evento Institucional (NUGEDS)",
+      "regra": "fixa",
+      "dia": 10,
+      "mes": 3,
+      "dur": 1,
+      "ajuste": "util"
+    },
+    {
+      "id": "nu-homofobia",
+      "grupo": "NUGEDS",
+      "tipo": "evento",
+      "desc": "Dia Internacional contra a Homofobia – Comunicação Institucional (NUGEDS)",
+      "regra": "fixa",
+      "dia": 17,
+      "mes": 5,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "nu-orgulho",
+      "grupo": "NUGEDS",
+      "tipo": "evento",
+      "desc": "{ed:2025} Semana do Orgulho LGBTQIAPN+ de Canindé – Evento Institucional (NUGEDS)",
+      "regra": "semana",
+      "ordem": 1,
+      "dow": 2,
+      "mes": 6,
+      "dur": 3
+    },
+    {
+      "id": "nu-mulhernegra",
+      "grupo": "NUGEDS",
+      "tipo": "evento",
+      "desc": "Dia Internacional da Mulher Negra Latino-americana e Caribenha – Comunicação Institucional (NUGEDS)",
+      "regra": "fixa",
+      "dia": 25,
+      "mes": 7,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "nu-feminicidio",
+      "grupo": "NUGEDS",
+      "tipo": "evento",
+      "desc": "Dia Estadual do Combate ao Feminicídio (Lei nº 8.375/2017) – Cine Debate (NUGEDS)",
+      "regra": "fixa",
+      "dia": 29,
+      "mes": 7,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "nu-lesbica",
+      "grupo": "NUGEDS",
+      "tipo": "evento",
+      "desc": "Dia Internacional da Visibilidade Lésbica – Evento (NUGEDS)",
+      "regra": "fixa",
+      "dia": 26,
+      "mes": 8,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "nu-bi",
+      "grupo": "NUGEDS",
+      "tipo": "evento",
+      "desc": "Dia Internacional da Visibilidade Bissexual – Intervenção (NUGEDS)",
+      "regra": "fixa",
+      "dia": 23,
+      "mes": 9,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "nu-violencia",
+      "grupo": "NUGEDS",
+      "tipo": "evento",
+      "desc": "Dia Internacional de Combate à Violência contra a Mulher – Evento com a Secretaria das Mulheres (NUGEDS)",
+      "regra": "fixa",
+      "dia": 25,
+      "mes": 11,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "ne-cine-indig",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "Povos indígenas, territórios e resistência – CineDeburu (NEABI)",
+      "regra": "fixa",
+      "dia": 8,
+      "mes": 2,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "ne-racial",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "Dia Internacional de Luta pela Eliminação da Discriminação Racial e Data Magna do Ceará – Mesa-redonda (NEABI)",
+      "regra": "fixa",
+      "dia": 23,
+      "mes": 3,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "ne-povos",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "Dia dos Povos Indígenas – Vivência (NEABI)",
+      "regra": "fixa",
+      "dia": 19,
+      "mes": 4,
+      "dur": 1,
+      "ajuste": "util"
+    },
+    {
+      "id": "ne-jornada-ind",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "Jornada Indígena (NEABI)",
+      "regra": "semana",
+      "ordem": -1,
+      "dow": 1,
+      "mes": 4,
+      "dur": 5
+    },
+    {
+      "id": "ne-abolicao",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "Abolição inconclusa e Dia da África – CineDeburu (NEABI)",
+      "regra": "fixa",
+      "dia": 13,
+      "mes": 5,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "ne-oficina",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "Culturas populares e ancestralidades afro-indígenas no Ceará – Oficina Temática (NEABI)",
+      "regra": "fixa",
+      "dia": 25,
+      "mes": 6,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "ne-mulhernegra",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "Dia Internacional da Mulher Negra Latino-Americana e Caribenha – Mesa-redonda (NEABI)",
+      "regra": "fixa",
+      "dia": 26,
+      "mes": 7,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "ne-indig-ago",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "Encontro formativo – Dia Internacional dos Povos Indígenas (NEABI)",
+      "regra": "fixa",
+      "dia": 9,
+      "mes": 8,
+      "dur": 1,
+      "ajuste": "util"
+    },
+    {
+      "id": "ne-bemviver",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "Territórios do Bem Viver: conexão Amazônia-Caatinga (NEABI)",
+      "regra": "fixa",
+      "dia": 5,
+      "mes": 9,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "ne-curriculo",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "Currículo e práticas pedagógicas antirracistas – Oficina Pedagógica (NEABI)",
+      "regra": "fixa",
+      "dia": 15,
+      "mes": 9,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "ne-colonialidade",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "Colonialidade, memória e resistência dos povos originários – CineDeburu (NEABI)",
+      "regra": "fixa",
+      "dia": 13,
+      "mes": 10,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "ne-jornada-negra",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "{ed:2024} Jornada Negra da Educação (NEABI)",
+      "regra": "semana",
+      "ordem": 4,
+      "dow": 1,
+      "mes": 11,
+      "dur": 5
+    },
+    {
+      "id": "ne-palestina",
+      "grupo": "NEABI",
+      "tipo": "evento",
+      "desc": "Dia Internacional de Solidariedade com o Povo Palestino – CineDeburu (NEABI)",
+      "regra": "fixa",
+      "dia": 29,
+      "mes": 11,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "na-libras",
+      "grupo": "NAPNE",
+      "tipo": "evento",
+      "desc": "Dia da Libras",
+      "regra": "fixa",
+      "dia": 24,
+      "mes": 4,
+      "dur": 1,
+      "ajuste": "util"
+    },
+    {
+      "id": "na-setsurdo",
+      "grupo": "NAPNE",
+      "tipo": "evento",
+      "desc": "Setembro Surdo",
+      "regra": "semana",
+      "ordem": 3,
+      "dow": 2,
+      "mes": 9,
+      "dur": 3
+    },
+    {
+      "id": "pe-educacao",
+      "grupo": "Pedagogia",
+      "tipo": "evento",
+      "desc": "Dia Mundial da Educação (Pedagogia)",
+      "regra": "fixa",
+      "dia": 28,
+      "mes": 4,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "pe-semana",
+      "grupo": "Pedagogia",
+      "tipo": "evento",
+      "desc": "Semana da Pedagogia (Pedagogia)",
+      "regra": "semana",
+      "ordem": 3,
+      "dow": 1,
+      "mes": 5,
+      "dur": 5
+    },
+    {
+      "id": "pe-alfabetizacao",
+      "grupo": "Pedagogia",
+      "tipo": "evento",
+      "desc": "Dia Mundial da Alfabetização (Pedagogia)",
+      "regra": "fixa",
+      "dia": 8,
+      "mes": 9,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "pe-sertoes",
+      "grupo": "Pedagogia",
+      "tipo": "evento",
+      "desc": "{ed:2026} Seminário Nacional de Educação dos Sertões (Pedagogia)",
+      "regra": "semana",
+      "ordem": 2,
+      "dow": 1,
+      "mes": 9,
+      "dur": 5
+    },
+    {
+      "id": "pe-freire",
+      "grupo": "Pedagogia",
+      "tipo": "evento",
+      "desc": "Nascimento de Paulo Freire (Pedagogia)",
+      "regra": "fixa",
+      "dia": 19,
+      "mes": 9,
+      "dur": 1,
+      "ajuste": "nenhum"
+    },
+    {
+      "id": "mu-semana",
+      "grupo": "Música",
+      "tipo": "evento",
+      "desc": "Semana da Música (Música)",
+      "regra": "semana",
+      "ordem": 4,
+      "dow": 3,
+      "mes": 11,
+      "dur": 2
+    }
+  ]
+}
