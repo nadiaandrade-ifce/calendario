@@ -425,7 +425,8 @@
       "substitui": "",
       "destaque": true,
       "modeloId": "di-col1",
-      "anoModelo": 2027
+      "anoModelo": 2027,
+      "resumo": true
     },
     {
       "tipo": "evento",
@@ -435,7 +436,8 @@
       "substitui": "",
       "destaque": true,
       "modeloId": "di-col2",
-      "anoModelo": 2027
+      "anoModelo": 2027,
+      "resumo": true
     },
     {
       "tipo": "evento",
@@ -445,7 +447,8 @@
       "substitui": "",
       "destaque": false,
       "modeloId": "cae-acolhida",
-      "anoModelo": 2027
+      "anoModelo": 2027,
+      "resumo": true
     },
     {
       "tipo": "rotina",
@@ -789,7 +792,8 @@
       "dow": 3,
       "mes": 3,
       "dur": 1,
-      "destaque": true
+      "destaque": true,
+      "resumo": true
     },
     {
       "id": "di-col2",
@@ -801,7 +805,8 @@
       "dow": 3,
       "mes": 9,
       "dur": 1,
-      "destaque": true
+      "destaque": true,
+      "resumo": true
     },
     {
       "id": "di-af1",
@@ -1109,7 +1114,8 @@
       "ancora": "s1ini",
       "offset": 0,
       "contagem": "corridos",
-      "dur": 1
+      "dur": 1,
+      "resumo": true
     },
     {
       "id": "cae-carnaval",
