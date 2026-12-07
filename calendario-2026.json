@@ -1,0 +1,820 @@
+{
+  "inst": "IFCE — Campus Canindé",
+  "titulo": "Calendário Letivo 2026 COMPLETO",
+  "ano": "2026",
+  "periodos": [
+    {
+      "nome": "2026.1/ Etapa 1",
+      "ini": "2026-01-27",
+      "fim": "2026-04-13",
+      "meta": 10
+    },
+    {
+      "nome": "2026.1/ Etapa 2",
+      "ini": "2026-04-14",
+      "fim": "2026-06-25",
+      "meta": 10
+    },
+    {
+      "nome": "2026.2/ Etapa 1",
+      "ini": "2026-07-27",
+      "fim": "2026-10-01",
+      "meta": 10
+    },
+    {
+      "nome": "2026.2/ Etapa 2",
+      "ini": "2026-10-02",
+      "fim": "2026-12-18",
+      "meta": 10
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "feriado",
+      "ini": "2026-01-01",
+      "fim": "",
+      "desc": "Confraternização Universal",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "ferias",
+      "ini": "2026-01-02",
+      "fim": "2026-01-21",
+      "desc": "Férias docentes",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-01-21",
+      "fim": "2026-01-24",
+      "desc": "Solicitar matrícula on-line pelo sistema acadêmico (2026.1)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "planejamento",
+      "ini": "2026-01-22",
+      "fim": "2026-01-23",
+      "desc": "Encontro Pedagógico",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "planejamento",
+      "ini": "2026-01-26",
+      "fim": "",
+      "desc": "Planejamento geral",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-01-26",
+      "fim": "",
+      "desc": "Processamento das solicitações de matrícula pela CCA (2026.1)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-01-27",
+      "fim": "",
+      "desc": "Início do semestre letivo e Acolhida dos estudantes",
+      "substitui": "",
+      "destaque": false,
+      "resumo": true
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-01-27",
+      "fim": "2026-01-29",
+      "desc": "Solicitar ajuste de matrícula on-line pelo sistema acadêmico (2026.1)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-01-27",
+      "fim": "2026-02-05",
+      "desc": "Solicitar aproveitamento de componente curricular – estudantes ingressantes (2026.1)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-01-27",
+      "fim": "2026-02-25",
+      "desc": "Solicitar aproveitamento de componente curricular – estudantes veteranos (2026.1)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-01-27",
+      "fim": "2026-02-25",
+      "desc": "Solicitar trancamento de componente curricular (2026.1)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-01-29",
+      "fim": "",
+      "desc": "Dia da Visibilidade Trans",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-01-30",
+      "fim": "",
+      "desc": "Processamento das solicitações de ajuste de matrícula pela CCA (2026.1)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-02-11",
+      "fim": "",
+      "desc": "Dia Internacional das Mulheres e Meninas na Ciência",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2026-02-16",
+      "fim": "",
+      "desc": "Recesso de Carnaval",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-02-17",
+      "fim": "",
+      "desc": "Carnaval",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2026-02-18",
+      "fim": "",
+      "desc": "Recesso de Carnaval",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-02-27",
+      "fim": "",
+      "desc": "Entrega do PIT 2026.1 e do RIT 2025.2",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2026-03-07",
+      "fim": "",
+      "desc": "Sábado letivo (repõe segunda)",
+      "substitui": "1",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-03-11",
+      "fim": "",
+      "desc": "Dia Alusivo ao 8M",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-03-18",
+      "fim": "",
+      "desc": "Reunião com todos os estudantes sobre o Orçamento Participativo / 2026",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-03-19",
+      "fim": "",
+      "desc": "Dia de São José",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2026-03-20",
+      "fim": "",
+      "desc": "Recesso",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-03-25",
+      "fim": "",
+      "desc": "Dia da Carta Magna",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-03-31",
+      "fim": "",
+      "desc": "Dia Internacional da Visibilidade Trans",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-04-03",
+      "fim": "",
+      "desc": "Paixão de Cristo",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2026-04-11",
+      "fim": "",
+      "desc": "Sábado letivo (repõe sexta)",
+      "substitui": "5",
+      "destaque": false
+    },
+    {
+      "tipo": "letivo",
+      "ini": "2026-04-13",
+      "fim": "",
+      "desc": "Final da N1",
+      "substitui": "",
+      "destaque": false,
+      "resumo": true
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-04-15",
+      "fim": "",
+      "desc": "Colação de Grau",
+      "substitui": "",
+      "destaque": false,
+      "resumo": true
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2026-04-20",
+      "fim": "",
+      "desc": "Recesso",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-04-21",
+      "fim": "",
+      "desc": "Dia de Tiradentes",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-04-24",
+      "fim": "",
+      "desc": "Dia da LIBRAS",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-05-01",
+      "fim": "",
+      "desc": "Dia do Trabalho",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "reuniaopais",
+      "ini": "2026-05-06",
+      "fim": "",
+      "desc": "Reunião de pais",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2026-05-09",
+      "fim": "",
+      "desc": "Sábado letivo (repõe sexta)",
+      "substitui": "5",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-05-15",
+      "fim": "",
+      "desc": "Dia Internacional contra a Homofobia",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-05-16",
+      "fim": "2026-06-14",
+      "desc": "Renovar matrícula para 2026.2 (no sistema acadêmico para o Ensino Médio)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-05-22",
+      "fim": "2026-06-12",
+      "desc": "Solicitar reingresso ou reabertura de matrícula para o semestre 2026.2",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-06-04",
+      "fim": "",
+      "desc": "Corpus Christi",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2026-06-05",
+      "fim": "",
+      "desc": "Recesso",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-06-16",
+      "fim": "2026-06-18",
+      "desc": "Dia Internacional do Orgulho LGBT",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2026-06-20",
+      "fim": "",
+      "desc": "Sábado letivo (repõe quarta)",
+      "substitui": "3",
+      "destaque": false
+    },
+    {
+      "tipo": "letivo",
+      "ini": "2026-06-25",
+      "fim": "",
+      "desc": "Final do Semestre",
+      "substitui": "",
+      "destaque": false,
+      "resumo": true
+    },
+    {
+      "tipo": "avaliacao",
+      "ini": "2026-06-26",
+      "fim": "",
+      "desc": "Avaliação Final",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "planejamento",
+      "ini": "2026-06-29",
+      "fim": "",
+      "desc": "Conselho de Classe",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "ferias",
+      "ini": "2026-06-30",
+      "fim": "2026-07-20",
+      "desc": "Férias docentes",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-07-20",
+      "fim": "2026-07-23",
+      "desc": "Solicitar matrícula on-line pelo sistema acadêmico (2026.2)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "planejamento",
+      "ini": "2026-07-21",
+      "fim": "",
+      "desc": "Planejamento Geral / Inventário Patrimônio",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "planejamento",
+      "ini": "2026-07-22",
+      "fim": "2026-07-23",
+      "desc": "Encontro Pedagógico",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "planejamento",
+      "ini": "2026-07-24",
+      "fim": "",
+      "desc": "Planejamento Geral / Inventário Patrimônio",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-07-24",
+      "fim": "",
+      "desc": "Processamento das solicitações de matrícula pela CCA (2026.2)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-07-25",
+      "fim": "",
+      "desc": "Dia Internacional da Mulher Negra, Latino-Americana e Caribenha",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-07-27",
+      "fim": "",
+      "desc": "Início do período para solicitar trancamento de componente curricular (2026.2)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-07-27",
+      "fim": "",
+      "desc": "Início do semestre letivo e Acolhida dos estudantes",
+      "substitui": "",
+      "destaque": false,
+      "resumo": true
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-07-27",
+      "fim": "2026-07-29",
+      "desc": "Solicitar ajuste de matrícula on-line pelo sistema acadêmico (2026.2)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-07-27",
+      "fim": "2026-08-05",
+      "desc": "Solicitar aproveitamento de componente curricular – alunos ingressantes (2026.2)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-07-27",
+      "fim": "2026-08-25",
+      "desc": "Solicitar aproveitamento de componente curricular – alunos veteranos (2026.2)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-07-29",
+      "fim": "",
+      "desc": "Feriado Municipal",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-07-30",
+      "fim": "",
+      "desc": "Processamento das solicitações de ajuste de matrícula pela CCA (2026.2)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2026-08-01",
+      "fim": "",
+      "desc": "Sábado letivo (repõe segunda)",
+      "substitui": "1",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-08-12",
+      "fim": "",
+      "desc": "Fórum de Assuntos Estudantis",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-08-19",
+      "fim": "",
+      "desc": "Colação de Grau",
+      "substitui": "",
+      "destaque": false,
+      "resumo": true
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-08-26",
+      "fim": "",
+      "desc": "Dia Internacional da Visibilidade Lésbica",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-08-27",
+      "fim": "",
+      "desc": "Entrega do PIT 2026.2 e do RIT 2026.1",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2026-08-29",
+      "fim": "",
+      "desc": "Sábado letivo (repõe quarta)",
+      "substitui": "3",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-09-07",
+      "fim": "",
+      "desc": "Independência do Brasil",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2026-09-19",
+      "fim": "",
+      "desc": "Sábado letivo (repõe quinta)",
+      "substitui": "4",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-09-23",
+      "fim": "",
+      "desc": "Dia Internacional da Visibilidade Bissexual",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-09-29",
+      "fim": "2026-10-01",
+      "desc": "Universo IFCE",
+      "substitui": "",
+      "destaque": false,
+      "resumo": true
+    },
+    {
+      "tipo": "letivo",
+      "ini": "2026-10-01",
+      "fim": "",
+      "desc": "Final da N1",
+      "substitui": "",
+      "destaque": false,
+      "resumo": true
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-10-02",
+      "fim": "",
+      "desc": "Evento: Setembro Surdo",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2026-10-03",
+      "fim": "",
+      "desc": "Sábado letivo (repõe sexta)",
+      "substitui": "5",
+      "destaque": false
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2026-10-07",
+      "fim": "2026-10-16",
+      "desc": "Recesso Festejos de São Francisco",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-10-12",
+      "fim": "",
+      "desc": "Padroeira do Brasil",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-10-15",
+      "fim": "",
+      "desc": "Dia do Professor",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "letivo",
+      "ini": "2026-10-22",
+      "fim": "",
+      "desc": "Conselho de Classe",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2026-10-24",
+      "fim": "",
+      "desc": "Sábado letivo (repõe segunda)",
+      "substitui": "1",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-10-28",
+      "fim": "",
+      "desc": "Dia do Servidor Público",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-11-02",
+      "fim": "",
+      "desc": "Dia de Finados",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-11-03",
+      "fim": "2026-11-06",
+      "desc": "III Jornada Negra da Educação",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2026-11-07",
+      "fim": "",
+      "desc": "Sábado letivo (repõe quarta)",
+      "substitui": "3",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-11-10",
+      "fim": "2026-12-16",
+      "desc": "Renovar matrícula para 2027.1 (no sistema acadêmico para o Ensino Médio)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "reuniaopais",
+      "ini": "2026-11-11",
+      "fim": "",
+      "desc": "Reunião de pais",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-11-16",
+      "fim": "2026-11-19",
+      "desc": "Jogos Sub19 do IFCE (previsão)",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "rotina",
+      "ini": "2026-11-16",
+      "fim": "2026-12-07",
+      "desc": "Solicitar reingresso ou reabertura de matrícula para o semestre 2027.1",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-11-20",
+      "fim": "",
+      "desc": "Dia da Consciência Negra",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-11-23",
+      "fim": "",
+      "desc": "Início da Campanha: 16 dias de ativismo pelo fim da violência contra as mulheres",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2026-11-28",
+      "fim": "",
+      "desc": "Sábado letivo (repõe sexta)",
+      "substitui": "5",
+      "destaque": false
+    },
+    {
+      "tipo": "sabletivo",
+      "ini": "2026-12-05",
+      "fim": "",
+      "desc": "Sábado letivo (repõe quarta)",
+      "substitui": "3",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-12-08",
+      "fim": "",
+      "desc": "Fim da Campanha: 16 dias de ativismo pelo fim da violência contra as mulheres",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "evento",
+      "ini": "2026-12-16",
+      "fim": "",
+      "desc": "Colação de Grau",
+      "substitui": "",
+      "destaque": false,
+      "resumo": true
+    },
+    {
+      "tipo": "letivo",
+      "ini": "2026-12-18",
+      "fim": "",
+      "desc": "Encerramento da N2 / semestre letivo",
+      "substitui": "",
+      "destaque": false,
+      "resumo": true
+    },
+    {
+      "tipo": "avaliacao",
+      "ini": "2026-12-21",
+      "fim": "",
+      "desc": "Avaliação Final",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "planejamento",
+      "ini": "2026-12-22",
+      "fim": "",
+      "desc": "Conselho de Classe",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "recesso",
+      "ini": "2026-12-24",
+      "fim": "",
+      "desc": "Recesso",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "feriado",
+      "ini": "2026-12-25",
+      "fim": "",
+      "desc": "Natal",
+      "substitui": "",
+      "destaque": false
+    },
+    {
+      "tipo": "ferias",
+      "ini": "2026-12-28",
+      "fim": "2026-12-31",
+      "desc": "Férias docentes",
+      "substitui": "",
+      "destaque": false
+    }
+  ],
+  "observacao": "Arquivo histórico reconstruído a partir do PDF 'CALENDÁRIO 2026.2 ATUALIZADO' (planilha usada em 2026), em 07/12/2026."
+}
